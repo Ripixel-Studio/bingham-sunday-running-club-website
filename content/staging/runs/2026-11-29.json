@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-29T09:49:51.416Z",
+  "mainPhoto": "/images/races/2026-11-29.jpg",
+  "body": "The lurghi has taken out a few of us, but the rest still turned up to smash out about 5k 💪",
+  "participants": [
+    {
+      "runner": "simon",
+      "distance": 6.3,
+      "smallLoops": 0,
+      "mediumLoops": 0,
+      "longLoops": 0,
+      "time": "27:34"
+    },
+    {
+      "runner": "beth",
+      "smallLoops": 1,
+      "mediumLoops": 0,
+      "longLoops": 3,
+      "time": "32:39"
+    },
+    {
+      "runner": "emily",
+      "smallLoops": 0,
+      "mediumLoops": 0,
+      "longLoops": 4,
+      "time": "32:09"
+    },
+    {
+      "runner": "helen",
+      "smallLoops": 0,
+      "mediumLoops": 0,
+      "longLoops": 4,
+      "time": "30:56"
+    },
+    {
+      "runner": "adam",
+      "distance": 5,
+      "smallLoops": 0,
+      "mediumLoops": 0,
+      "longLoops": 0,
+      "time": "26:54"
+    },
+    {
+      "runner": "bella",
+      "smallLoops": 0,
+      "mediumLoops": 0,
+      "longLoops": 4,
+      "time": "32:12"
+    },
+    {
+      "runner": "beth-w",
+      "smallLoops": 0,
+      "mediumLoops": 0,
+      "longLoops": 5,
+      "time": "34:21"
+    },
+    {
+      "runner": "daisy",
+      "smallLoops": 0,
+      "mediumLoops": 1,
+      "longLoops": 3,
+      "time": "30:58"
+    },
+    {
+      "runner": "dean",
+      "smallLoops": 0,
+      "mediumLoops": 0,
+      "longLoops": 4,
+      "time": "28:34"
+    },
+    {
+      "runner": "holly",
+      "smallLoops": 0,
+      "mediumLoops": 0,
+      "longLoops": 4,
+      "time": "30:26"
+    },
+    {
+      "runner": "max",
+      "distance": 5,
+      "smallLoops": 0,
+      "mediumLoops": 0,
+      "longLoops": 0,
+      "time": "27:20"
+    }
+  ]
+}
