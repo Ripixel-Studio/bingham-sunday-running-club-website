@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-13T09:46:09.740Z",
+  "body": "The day after some Christmas parties, only the keenest survived! Christmas edition next week 🎄🎁",
+  "participants": [
+    {
+      "runner": "helen",
+      "smallLoops": 0,
+      "mediumLoops": 0,
+      "longLoops": 4,
+      "time": "30:29"
+    },
+    {
+      "runner": "daisy",
+      "smallLoops": 0,
+      "mediumLoops": 0,
+      "longLoops": 4,
+      "time": "31:33"
+    },
+    {
+      "runner": "james",
+      "smallLoops": 0,
+      "mediumLoops": 0,
+      "longLoops": 2,
+      "time": "21:22"
+    },
+    {
+      "runner": "sarah",
+      "distance": 5,
+      "smallLoops": 0,
+      "mediumLoops": 0,
+      "longLoops": 0,
+      "time": "33:43"
+    },
+    {
+      "runner": "sean",
+      "smallLoops": 0,
+      "mediumLoops": 1,
+      "longLoops": 4,
+      "time": "35:05"
+    },
+    {
+      "runner": "steve",
+      "distance": 4,
+      "smallLoops": 0,
+      "mediumLoops": 0,
+      "longLoops": 0,
+      "time": "27:20"
+    },
+    {
+      "runner": "victoria",
+      "distance": 5,
+      "smallLoops": 0,
+      "mediumLoops": 0,
+      "longLoops": 0,
+      "time": "33:44"
+    },
+    {
+      "runner": "will-s",
+      "distance": 7,
+      "smallLoops": 0,
+      "mediumLoops": 0,
+      "longLoops": 0,
+      "time": "35:38"
+    },
+    {
+      "runner": "lana",
+      "smallLoops": 1,
+      "mediumLoops": 1,
+      "longLoops": 2,
+      "time": "34:38"
+    }
+  ]
+}
